@@ -1,0 +1,77 @@
+{
+  "basics": {
+    "name": "SYED HASNAIN AHMAD",
+    "title": "GRAPHIC DESIGNER",
+    "summary": "Creative and detail-oriented Graphic Designer with hands-on experience in developing logos, social media posts, posters, and marketing materials. Skilled in using Adobe Photoshop, Ai, and Canva to deliver visually appealing designs that align with client and brand needs. Currently pursuing a Bachelor’s in Computer Science, combining technical knowledge with design expertise to create impactful and innovative solutions. Strong time management and communication skills with the ability to handle multiple projects under tight deadlines.",
+    "location": "Awan Market, Rawalpindi Pakistan",
+    "email": "shasnain9942900@gmail.com",
+    "phone": "+92 321-9942900"
+  },
+  "experience": [
+    {
+      "company": "Astore Company",
+      "role": "Graphic Designer",
+      "dates": "2023 – Present",
+      "bullets": [
+        "Designed and developed creative visual content including logos, social media posts, posters, and marketing materials.",
+        "Used tools such as Adobe Photoshop, Ai, and Canva to create high quality visuals.",
+        "Ensured brand consistency across all digital and print designs.",
+        "Managed multiple design projects under tight deadlines with attention to detail."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor's in Computer Science (BSCS)",
+      "institution": "Barani Institute of Information Technology",
+      "dates": "2022 - 2026"
+    },
+    {
+      "degree": "F.Sc (Pre-engineering)",
+      "institution": "I.M.C.B I-10/1 ISLAMABAD",
+      "dates": "2018 - 2020"
+    },
+    {
+      "degree": "Matric in Science",
+      "institution": "I.M.C.B I-10/1 ISLAMABAD",
+      "dates": "2016 - 2018"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Core Skills",
+      "items": [
+        "Graphic Designer",
+        "Digital Marketing",
+        "Video Editing",
+        "Web Developer",
+        "Communication Skills",
+        "Coding"
+      ]
+    },
+    {
+      "category": "Programming Languages",
+      "items": [
+        "C++",
+        "Java",
+        "Python",
+        ".Net"
+      ]
+    },
+    {
+      "category": "Design Tools",
+      "items": [
+        "Adobe Photoshop",
+        "Adobe Illustrator (Ai)",
+        "Canva"
+      ]
+    },
+    {
+      "category": "Languages",
+      "items": [
+        "English",
+        "Urdu"
+      ]
+    }
+  ]
+}
